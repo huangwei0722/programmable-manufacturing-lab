@@ -69,6 +69,13 @@ Recommended physical action: {'laser_power': ..., 'scan_speed': ...}
 Saved plot: examples/process_window_recommendation.png
 ```
 
+## Uncertainty calibration plot
+
+```bash
+python examples/plot_uncertainty_calibration.py
+```
+
+This example trains the demo model on a smaller dataset, runs it on the held-out test set, and saves a scatter plot at `examples/uncertainty_calibration.png` comparing the predicted quality uncertainty (x-axis) with the absolute prediction error (y-axis). A roughly rising trend means the model's uncertainty grows with its real error; a flat cloud suggests the uncertainty estimate is not tracking error well.
 ## Run the tool-wear environment
 
 ```bash
@@ -96,9 +103,9 @@ src/imwm/
   models/rssm.py             # RSSM-inspired latent dynamics model
 
 examples/
-  run_demo.py                # End-to-end runnable demo
-  run_tool_wear.py           # Tool-wear environment smoke example
-
+  run_demo.py                       # End-to-end runnable demo
+  plot_uncertainty_calibration.py   # Scatter plot of predicted uncertainty vs. absolute error
+  run_tool_wear.py                  # Tool-wear environment smoke example
 tests/
   test_shapes.py             # Basic shape and planner tests
   test_tool_wear_env.py      # Tool-wear environment smoke tests
