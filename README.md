@@ -1,3 +1,9 @@
+# Programmable Manufacturing Lab
+
+[![World model downloads](https://img.shields.io/github/downloads/programmablemanufacturing/programmable-manufacturing-lab/v0.1-industrial-world-model/industrial-world-model-v0.1.zip?label=world%20model%20downloads&displayAssetName=false)](https://github.com/programmablemanufacturing/programmable-manufacturing-lab/releases/tag/v0.1-industrial-world-model)
+
+Open research and community infrastructure for **industrial world models**, Physical AI decision layers, and programmable manufacturing.
+
 Latest release: [v0.1-industrial-world-model](https://github.com/programmablemanufacturing/programmable-manufacturing-lab/releases/tag/v0.1-industrial-world-model)
 
 ## Quick start
@@ -9,13 +15,22 @@ python examples/run_demo.py
 pytest
 ```
 
-# Programmable Manufacturing Lab
+## Download
 
-Open research and community infrastructure for **industrial world models**, Physical AI decision layers, and programmable manufacturing.
+A packaged public snapshot of the Industrial Manufacturing World Model v0.1 is available from the GitHub Releases page:
+
+- [industrial-world-model-v0.1.zip](https://github.com/programmablemanufacturing/programmable-manufacturing-lab/releases/download/v0.1-industrial-world-model/industrial-world-model-v0.1.zip)
+
+This package contains synthetic, non-proprietary examples for education, benchmarking, and community contribution.
+
 
 Foundation models generate information. Physical industries need systems that can make better decisions under real-world constraints.
 
 This repository explores how manufacturing teams can move from trial-and-error process development toward **physics-grounded decision systems** that reason about process states, uncertainty, experiments, qualification requirements, and physical feedback.
+
+![Example output from the synthetic industrial world model demo](assets/process_window_recommendation.png)
+
+*Example output from the synthetic industrial world model demo.*
 
 The initial technical focus is an open scaffold for **industrial world models**: lightweight abstractions that represent manufacturing as a state-transition process under physics constraints, sparse data, and evolving process observations.
 
